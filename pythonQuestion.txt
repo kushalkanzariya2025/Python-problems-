@@ -1,0 +1,19 @@
+🟢 Level 1: Easy (Absolute Beginner)
+
+Topics Covered: Print statements, Variables, Basic Math, If-Else, Simple Loops.
+
+1 Hello World: Ek Python program likho jo screen par "Hello, World!" aur apka naam print kare.
+2 Calculator (Basic): User se 2 numbers input lo aur unka Sum (+), Difference (-), Product (*), aur Division (/) print karo.
+3 Swap Variables: Do variables (a aur b) ki values ko ek dusre ke saath swap (exchange) karne ka program likho.
+4 Even or Odd: User se ek number lo aur check karo ki wo number Even (sam) hai ya Odd (visham).
+5 Largest of Three: User se 3 numbers input lo aur unme se sabse bada number find karo.
+6 Vowel or Consonant: User se ek character input lo aur check karo ki wo Vowel (a, e, i, o, u) hai ya Consonant.
+7 Simple Interest: Principal amount, Rate of interest, aur Time input lekar Simple Interest calculate karo. formula: (P * R * T) / 100
+8 Multiplication Table: User se ek number lo aur uski puri table (1 se 10 tak) print karo.
+9 Sum of Natural Numbers: 1 se lekar N (user input) tak saare numbers ka sum calculate karo.
+10 Factorial: Ekr ka factoria numbel nikalne ka program likho (e.g., 5! = 5 * 4 * 3 * 2 * 1 = 120).
+11 Reverse a String: User ek word type kare aur aapka program use ulta (reverse) print kare (e.g., "Python" -> "nohtyP").
+12 Palindrome Check: Check karo ki ek string palindrome hai ya nahi (jaise "radar" ya "madam" jise aage ya pichhe se padhne par same hota hai).
+13 Count Vowels: Ek sentence mein kitne vowels hain, unhe count karne ka program likho.
+14 List Sum: Ek list banao jisme 5 numbers hon, aur un sabhi numbers ka total sum nikal kar print karo.
+15 Fibonacci Sequence: Fibonacci series ke pehle 10 terms print karo (0, 1, 1, 2, 3, 5, 8...).
